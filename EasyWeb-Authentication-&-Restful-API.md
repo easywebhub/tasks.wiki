@@ -1,13 +1,14 @@
 > Apply Application Standards for EasyWeb systems
 
-
 ### Authentication
  - External Authentication using Github, Gmail, Facebook, 
  - private authentication using EasyWeb account
- 
+ - after authenticated, return access token, and redirect to corresponding url
 
 ### Restful API Standard
 > EndPoint: `api.easywebhub.com`
+
+> Must have `access token`, after authorized at Authentication, to access 
 
 #### EasyWeb Users
  - GET: `/users`
@@ -15,10 +16,10 @@
  - GET:  `/user/userId/websites` (websites of a users)
  - PUT (PATCH): `/user/userId/websites/webId` (add a website managed by a user)
  
-### websites
+### User websites
  - GET:  `/websites`
- - POST: `/websites`   (create a new website with owner userId, defined in json body)
    - get basic info of list websites
+ - POST: `/websites`   (create a new website with owner userId, defined in json body)
    
  - GET:  `/websites/webId`  
    - get fullInfo of a website 
@@ -27,6 +28,10 @@
    - need to call PUT of user, `/user/userId/websites/webId`
 
  - DELETE: `/websites/webId/userId` (remove a user permission)
+
+### Marketplace 
+ - GET `/markets` : get list websites on marketplace
+ - POST `/markets`
 
 ### References
 #### Restful API:
