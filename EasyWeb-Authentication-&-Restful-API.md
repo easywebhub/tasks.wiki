@@ -13,7 +13,7 @@
 #### EasyWeb Users
  - GET: `/users`
  - GET: `/users/userId`
- - GET:  `/user/userId/websites` (websites of a users)
+ - GET:  `/user/userId/websites` (websites of a user)
  - PUT (PATCH): `/user/userId/websites/webId` (add a website managed by a user)
  
 ### User websites
