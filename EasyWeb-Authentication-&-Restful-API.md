@@ -29,6 +29,14 @@
 
  - DELETE: `/websites/webId/userId` (remove a user permission)
 
+#### Shopping cart:
+ - GET : `/websites/webID/orders`   : get all orders of this website
+ - POST: `/websites/webID`   :  ~~(include web publicKey)~~
+   - order info defined on `json` body
+
+#### Comment System
+- GET: `urls/urlId/comments` (like, share, rating)
+
 ### Marketplace 
  - GET `/markets` : get list websites on marketplace
  - POST `/markets`
