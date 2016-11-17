@@ -21,7 +21,13 @@
 - Source servers cần có SSD (HDD) lớn và mở rộng dễ dàng. CPU ko cần nhiều
 
 ### Deployment Servers
+
 > Chỉ chứa static websites, cho 2 version `Demo` và `Production` 
+
+- Singapore: Centos 7 x64: 1GB RAM: 45.76.150.222 
+- Chứa luôn chứa năng 
+   -  `Deployed Script`, Source [gitlab-vta](http://gitlab.vienthonga.com/nhudinhquocphuong/git-hook-listener)
+   - Gogs Wrapper
 
 - Trường hợp miễn phí, sẽ tiếp tục deploy lên github, surge.sh
 - Trường hợp có phí sẽ sử dụng làm hosting website
