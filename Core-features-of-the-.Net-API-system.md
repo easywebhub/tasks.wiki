@@ -12,5 +12,11 @@
   - không bị ảnh hưởng khi bổ sung thêm thông tin cho users
   - cho phép các API khác sử dụng để verify access token
 
+- Log & benchmark services
+  - Cho phép Log theo Error, Info, warning và dễ dàng bật tắt các chế độ này, trong web.config
+  - exception log
+  - ví dụ mẫu benchmark tốc độ xử lý
+- Restful API chuẩn
+  - Vài ví dụ mẫu cho việc xây dựng restful API
 
  
