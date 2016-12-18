@@ -1,5 +1,11 @@
 # EasyWeb Overview
 
+> - [Deployment Workflow of EasyWeb](https://github.com/easywebhub/tasks/wiki/Deployment-Workflow-of-EasyWeb)
+
+> - [System Overview](https://raw.githubusercontent.com/easywebhub/easyapp/semantic-ui/documents/System-Overview.png)
+
+> - [EasyWeb Components](https://github.com/easywebhub/easyapp/blob/semantic-ui/documents/EasyWeb%20Components.png?raw=true)
+
 ### EasyBuider: a cross-platform sofware on Windows, Linux, Mac
 
 ### API EasyWeb `api.easywebhub.com`
@@ -62,5 +68,3 @@
 ![](https://github.com/easywebhub/easyapp/raw/master/documents/DeploymentWorkflow.png)
 
 ### Sơ đồ chung
-- [System Overview](https://raw.githubusercontent.com/easywebhub/easyapp/semantic-ui/documents/System-Overview.png)
-- [EasyWeb Components](https://github.com/easywebhub/easyapp/blob/semantic-ui/documents/EasyWeb%20Components.png?raw=true)
