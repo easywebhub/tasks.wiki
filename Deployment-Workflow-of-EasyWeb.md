@@ -1,5 +1,5 @@
 
-### Status of steps in belowed diagram
+### Status of workflow 
 1. [x] **1 -> 2** 
 - [ ] **2 -> 1**  not test 
 - [ ] **1b -> 2**  do in future
@@ -9,8 +9,9 @@
 - [ ] **3b -> 4** 
 - [ ] **4 -> 4b**
 - [ ] **3b -> 5** 
+- [ ] **0**  build servers 
 
 ### Workflow diagram
 
-![easyweb deployment diaram](https://github.com/easywebhub/easyapp/blob/master/documents/DeploymentWorkflow.png?raw=true)
+![easyweb deployment diaram](https://github.com/easywebhub/easyapp/blob/master/documents/DeploymentWorkflow.png)
 
