@@ -12,7 +12,9 @@
 - US location 107.175.56.236 win 2012 4GB RAM
 - same with `api.easywebhub.com`
 
-### Source, Build Servers: `source.easywebhub.com`
+### Source Servers: `source.easywebhub.com`
+> Tương ứng ở `2, 3b`
+
 > Chứa toàn bộ source dùng để build EasyWeb websites
 > Chứa static websites, trong trường hợp đã build ở EasyBuilder tại máy users, hoặc ở Build Servers
 
@@ -32,10 +34,31 @@
 - Trường hợp miễn phí, sẽ tiếp tục deploy lên github, surge.sh
 - Trường hợp có phí sẽ sử dụng làm hosting website
 
+### Demo Servers
+> Tương ứng với `4`
+
+> Chứa static websites, dùng cho demo hoặc là server trung gian để push lên github
+
+ - domain:  `demo.easywebhub.com`
+ - VPS: Singapore: Centos 7 x64: 1GB RAM: 45.76.144.22 
+
+### Production Servers 
+> Tương ứng với `4`
+
+> Chứa static websites, dùng chạy website quan trọng, trả phí của khách hàng
+
+ - domain:  production.easywebhub.com
+ - VPS: Singapore: Centos 7 x64: 758MB RAM 45.76.152.19 
+
 ### Build Servers
+> Tương ứng với `0`
 > Dùng để build source thành static websites
 
 - Cần CPU nhiều, hoặc chia thành nhiều node để rút ngắn thời gian build
+
+### Mô hình hệ thống
+
+![](https://github.com/easywebhub/easyapp/raw/master/documents/DeploymentWorkflow.png)
 
 ### Sơ đồ chung
 - [System Overview](https://raw.githubusercontent.com/easywebhub/easyapp/semantic-ui/documents/System-Overview.png)
