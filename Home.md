@@ -1,7 +1,6 @@
 # EasyWeb Overview
 
-> - [EasyWeb, a revolution framework of future websites
-](https://github.com/easywebhub/easyapp/wiki/EasyWeb,-a--revolution-framework-of-future-websites(
+> - [EasyWeb, a revolution framework of future websites](https://github.com/easywebhub/easyapp/wiki/EasyWeb,-a--revolution-framework-of-future-websites)
 
 > - [Deployment Workflow of EasyWeb](https://github.com/easywebhub/tasks/wiki/Deployment-Workflow-of-EasyWeb)
 
@@ -9,7 +8,7 @@
 
 > - [EasyWeb Components](https://github.com/easywebhub/easyapp/blob/semantic-ui/documents/EasyWeb%20Components.png?raw=true)
 
-> - [EasyWeb Business Model- Draft](https://github.com/easywebhub/easyapp/wiki)
+> - EasyWeb Business Model- [Draft](https://github.com/easywebhub/easyapp/wiki)
 
 ### EasyBuider: a cross-platform sofware on Windows, Linux, Mac
 
