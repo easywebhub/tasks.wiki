@@ -9,7 +9,7 @@
 - Couchbase VPS:  `104.168.94.152` Ubuntu 14: 8GB RAM US (fair)
 
 ### AdminCenter EasyWeb `easyadmincp.com`
-- US location 107.175.56.236 win 2012 4GB RAM
+- US location `107.175.56.236` win 2012 4GB RAM
 - same with `api.easywebhub.com`
 
 ### Source Servers: `source.easywebhub.com`
@@ -39,15 +39,16 @@
 
 > Chứa static websites, dùng cho demo hoặc là server trung gian để push lên github
 
+
  - domain:  `demo.easywebhub.com`
  - VPS: Singapore: Centos 7 x64: 1GB RAM: 45.76.144.22 
 
 ### Production Servers 
-> Tương ứng với `4`
+> Tương ứng với `5`
 
 > Chứa static websites, dùng chạy website quan trọng, trả phí của khách hàng
 
- - domain:  production.easywebhub.com
+ - domain:  `production.easywebhub.com`
  - VPS: Singapore: Centos 7 x64: 758MB RAM 45.76.152.19 
 
 ### Build Servers
