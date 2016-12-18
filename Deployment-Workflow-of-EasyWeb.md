@@ -11,6 +11,9 @@
 - [ ] **3b -> 5** 
 - [ ] **0**  build servers 
 
+### EasyWeb Servers
+> Describe at [here](https://github.com/easywebhub/tasks/wiki/Home) 
+
 ### Workflow diagram
 
 ![easyweb deployment diaram](https://github.com/easywebhub/easyapp/blob/master/documents/DeploymentWorkflow.png)
