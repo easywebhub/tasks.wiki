@@ -1,3 +1,6 @@
+### Workflow diagram
+
+![easyweb deployment diaram](https://github.com/easywebhub/easyapp/blob/master/documents/DeploymentWorkflow.png)
 
 ### Status of workflow 
 1. [x] **1 -> 2** 
@@ -31,7 +34,5 @@
 ### EasyWeb Servers
 > Describe at [here](https://github.com/easywebhub/tasks/wiki/Home) 
 
-### Workflow diagram
 
-![easyweb deployment diaram](https://github.com/easywebhub/easyapp/blob/master/documents/DeploymentWorkflow.png)
 
