@@ -51,7 +51,9 @@
 
 
  - domain:  `demo.easywebhub.com`
- - VPS: Singapore: Centos 7 x64: 1GB RAM: 45.76.144.22 
+ - VPS: 
+    - thay the bằng Scaleway VPS 
+    - ~~Singapore: Centos 7 x64: 1GB RAM: 45.76.144.22~~ 
 
 ### Production Servers 
 > Tương ứng với `5`
