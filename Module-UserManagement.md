@@ -2,12 +2,12 @@
 ## Yêu cầu
 > Tạo ra users và phân vào vị trí, chức danh trong sơ đồ tổ chức
 
-### Tính năng của Groups
+### I. Tính năng của Groups
 > Sử dụng chủ yếu để quản lý phân quyền theo vị trí công việc trong tổ chức
 
 >  Đứng đầu tổ chức (CEO)  =>  Nhân viên thuộc nhóm nhỏ nhất => Nhân Viên
 
-#### Basic
+#### I.1 Tính năng cơ bản
 - [ ] Tạo mới groups, kế thừa quyền từ nhóm có sẵn
   - [ ] thông tin mô tả cho group
 - [ ] Cập nhật thông tin mô tả cho group
@@ -17,7 +17,7 @@
   - [ ] Phải delete các groups con bên trong trước
 - [ ] Liệt kê danh sách Users nằm trong groups
 
-#### Advanced
+#### I.2 Tính năng nâng cao
 - [ ] Quản lý Users trong Groups
   - [ ] Thêm / Xóa khỏi group
 
@@ -28,19 +28,17 @@
 - [ ] Thêm / Xóa quyền của groups
   - [ ] Tự động thêm | xóa quyền vào các groups con bên trong
 
+### II. Tính năng Users
 
-### Tính năng Users
-
-#### Tính năng dành cho owners
+#### II.1 Tính năng cơ bản
 - [ ] Tạo mới users, chọn Group mặc định
 - [ ] Cập nhật thông tin cá nhân của Users
 
 #### tính năng cho supervisors
 - [ ] Tìm kiếm Users theo tên
-- [ ] List users by groups
+- [ ] List users, filter by groups or param
 - [ ] Gán users vào groups có sẵn
 - [ ] Lock / ban/ active users
-
 
 ## Quản lý Quyền (Permissions) 
 
