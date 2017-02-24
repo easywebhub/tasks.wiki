@@ -40,13 +40,13 @@
 - [ ] Gán users vào groups có sẵn
 - [ ] Lock / ban/ active users
 
-## Quản lý Quyền (Permissions) 
+## III Quản lý Quyền (Permissions) 
 
-### Quyền quản lý Groups
+### III.a Quyền quản lý Groups
 
-### Quyền quản lý Users 
+### III.b Quyền quản lý Users 
 
-### Quyền cho một đối tượng cụ thể (object): 
+### III.c Quyền cho một đối tượng cụ thể (object): 
 > Map với Restful API
 
  - [ ] Create:  POST /objects
@@ -55,11 +55,11 @@
    - [ ] sử dụng để đổi trạng thái 
  - [ ] Delete:  DELETE /objects/{objectID}
 
-#### Quyền Xem report
+#### C.1 Quyền Xem report
 
 - [ ] ViewList:  GET /objects
 
-#### Các quyền khác
+#### C.2 Các quyền khác
 - [ ] Assign: 
   - Phân cho Users xử lý (một đối tượng)
   - Phân cho groups và hệ thống tự động chia
