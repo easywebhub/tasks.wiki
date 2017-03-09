@@ -19,7 +19,7 @@
   - _task thực hiện cập nhật tại đây_
 
 2. Build websites trên EasyWeb servers
-  - _task thực hiện cập nhật ở đây_
+  - thực hiện ở https://github.com/easywebhub/tasks/issues/74
 
 3. CMS hoạt động 
  - _task thực hiện bổ sung ở đây_
@@ -28,5 +28,4 @@
 ### Timeline thực hiện
 
 - dự kiến 6 tháng (04/2017 -> 09/2017)
-
 
