@@ -16,16 +16,15 @@
 
 ### Công việc
 1. Xây dựng, bổ sung websites mẫu
-  - _task thực hiện cập nhật tại đây_
+  - thực hiện ở https://github.com/easywebhub/tasks/issues/75
 
 2. Build websites trên EasyWeb servers
   - thực hiện ở https://github.com/easywebhub/tasks/issues/74
 
 3. CMS hoạt động 
- - _task thực hiện bổ sung ở đây_
+ - thực hiện ở https://github.com/easywebhub/tasks/issues/76
 
   
 ### Timeline thực hiện
 
 - dự kiến 6 tháng (04/2017 -> 09/2017)
-
