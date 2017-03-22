@@ -11,14 +11,20 @@
 > - EasyWeb Business Model- [Draft](https://github.com/easywebhub/easyapp/wiki)
 
 ### EasyBuider: a cross-platform sofware on Windows, Linux, Mac
+> Xây dựng website theo nhu cầu người dùng
+
+- Repo: https://github.com/easywebhub/easyapp
 
 ### API EasyWeb `api.easywebhub.com`
 > Cung cấp microservices API cho EasyBuilder and AdminCenter
 
+- Repo: https://github.com/easywebhub/BackendEasyWeb
 - VPS: `107.175.56.236`   win 2012 4GB RAM  US location  
 - Couchbase VPS:  `104.168.94.152` Ubuntu 14: 8GB RAM US (fair)
 
 ### AdminCenter EasyWeb `easyadmincp.com`
+
+- Repo: https://github.com/easywebhub/easyadmincp
 - US location `107.175.56.236` win 2012 4GB RAM
 - same with `api.easywebhub.com`
 
@@ -67,6 +73,7 @@
 > Tương ứng với `0`
 > Dùng để build source thành static websites
 
+- repo: https://github.com/easywebhub/ms-site-builder
 - Cần CPU nhiều, hoặc chia thành nhiều node để rút ngắn thời gian build
 
 ### Mô hình hệ thống
