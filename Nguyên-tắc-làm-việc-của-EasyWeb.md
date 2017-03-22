@@ -26,13 +26,13 @@
  - Trạng thái công Việc sẽ tổng hợp từ Công Việc chi tiết và đánh giá, cập nhật, thông báo lên trên
  - format báo cáo:   Trạng Thai - Tiêu đề công việc - Link chi tiết - Ghi chú
 
-### Mục đích
+### 2. Mục đích
 
 Việc đề ra 5 nguyên tắc này nhằm giúp team trở nên gắn kết, trao đổi, phối hợp công việc hiệu quả nhưng vẫn cho phép linh hoạt theo điều kiện của từng cá nhân. Mỗi cá nhân được chủ động, tự do trong việc thực hiện nhưng vẫn bảo đảm được tính trách nhiệm, tuân thủ để hoàn thành tốt nhất công việc được giao. 
 
 Các nguyên tắc này sẽ liên tục được nhắc nhở, vận dụng trong công việc, giữa các thành viên với nhau để rèn luyện, hình thành nên thói quen, thái độ tích cực hướng tới kết quả tốt hơn cho mỗi cá nhân cũng như thành công của tập thể EasyWeb.
 
-### Giải thích 
+### 3. Giải thích 
 
 - Trong 5 nguyên tắc trên, nguyên tắc số 1. "**Trách Nhiệm tạo Công Việc cho mình**" là quan trọng và cơ bản nhất. 
 
