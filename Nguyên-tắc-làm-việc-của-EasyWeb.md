@@ -4,28 +4,33 @@
 > gồm 5 nguyên tắc cơ bản, áp dụng từ tháng 10/2016.
 
 1. **Trách nhiệm tạo Công Việc cho mình**
-  - từ yêu cầu do thành viên khác đưa ra
-  - tự đề ra để cải thiện công việc.
-  - Không chỉ áp dụng cho cá nhân, mà cho nhóm hoặc tổ chức lớn hơn
+  
+    - từ yêu cầu do thành viên khác đưa ra
+    - tự đề ra để cải thiện công việc.
+    - Không chỉ áp dụng cho cá nhân, mà cho nhóm hoặc tổ chức lớn hơn
 
 2. **Công Việc phải có mô tả, có trạng thái , và có liên kết với Công việc khác**
-  - Dùng Issues để thể hiện Công Việc
-  - Trạng thái được mô tả bởi `Label`
-  - Liên kết nằm trên cùng của phần mô tả và link tới `Issue` công việc tương ứng
+    - Dùng Issues để thể hiện Công Việc
+    - Trạng thái được mô tả bởi `Label`
+    - Liên kết nằm trên cùng của phần mô tả và link tới `Issue` công việc tương ứng
  
 3. **Trao đổi phải dựa trên Công Việc, hạn chế trao đổi trực tiếp và cần lưu trữ lâu dài**
- - `Comment` trong `Issue` là cách trao đổi gián tiếp và lưu trữ hiệu quả
- - Đính kèm link `Code Commit` là cách hữu ích để biết rõ vấn đề đang trao đổi
- - kèm các các `Issue` liên quan để liên kết thông tin
+    - `Comment` trong `Issue` là cách trao đổi gián tiếp và lưu trữ hiệu quả
+    - Đính kèm link `Code Commit` là cách hữu ích để biết rõ vấn đề đang trao đổi
+    - kèm các các `Issue` liên quan để liên kết thông tin
  
-4. **Yêu cầu Công Việc được chia từ trên xuống**
- - được phân tích, chia nhỏ và giao cho từng cá nhân.
- - Issue chi tiết phải thực hiện bởi 1 cá nhân
- - Issue chi tiết không kéo dài quá 8h
+4. **Yêu cầu Công Việc được chia từ trên xuống theo thứ tự**
+    1. Yêu Cầu lớn được chia thành nhiều Yêu Cầu nhỏ hơn và giao cho từng cá nhân phụ trách.
+    2. Người nhận Yêu cầu tạo `Issues` theo nguyên tắc 2, `Comment` bên dưới Issue của Yêu Cầu lớn để xác nhận là đã tiếp nhận yêu cầu nhỏ.
+    3. Người đưa Yêu Cầu cập nhật link Issues cho từng Yêu cầu nhỏ đã giao
+    4. Người đưa Yêu Cầu theo dõi và nhắc nhở cập nhật trạng thái từng Yêu Cầu nhỏ
   
-5. **Trạng thái Công Việc được cập nhật từ dưới lên**
- - Trạng thái công Việc sẽ tổng hợp từ Công Việc chi tiết và đánh giá, cập nhật, thông báo lên trên
- - format báo cáo:   Trạng Thai - Tiêu đề công việc - Link chi tiết - Ghi chú
+5. **Báo Cáo Công Việc được cập nhật từ dưới lên theo thứ tự**
+    1. nhận báo cáo Trạng thái từ Công việc bên dưới
+    2. đánh giá độ chính xác của trạng thái vừa nhận
+    3. cập nhật Trạng Thái cho Công Việc hiện tại
+    4. báo cáo Trạng Thái thực hiện cho Yêu Cầu đã nhận
+ - format báo cáo:   `Trạng Thai` - Tiêu đề công việc - Link chi tiết - Ghi chú
 
 ### 2. Mục đích
 
@@ -59,9 +64,9 @@ Sử dụng comment, các bạn cũng không cần lo về việc thông tin sai
 
 Trên đây là ba nguyên tắc quan trọng nhất, và EasyWeb cũng bổ sung 2 nguyên tắc nữa, giúp các cá nhân dễ định hướng khi tương tác, trao đổi với nhau. 
 
- Nguyên tắc 4: `Top-Down`: "**Yêu cầu được phân tích, chia nhỏ và giao cho từng cá nhân.**`
+ Nguyên tắc 4: `Top-Down`: "**Yêu cầu Công Việc được chia từ trên xuống theo thứ tự**"
  
-Nguyên tắc 5: `Bottom-Up`: "**Trạng thái công Việc sẽ tổng hợp từ Công Việc chi tiết và đánh giá, cập nhật, thông báo lên trên.**"
+ Nguyên tắc 5: `Bottom-Up`: "**Báo Cáo Công Việc được cập nhật từ dưới lên theo thứ tự**", 
 
 Trên đây là giải thích sơ lược 5 Nguyên tắc cơ bản của EasyWeb, mỗi cá nhân cần dành thời gian review để hiểu thêm và vận dụng cho hợp lý vào thực tế. Để được như vậy, trước hết chúng ta cần tuân thủ, bám sát yêu cầu mà các Nguyên tắc đưa ra, thường xuyên rèn luyện áp dụng vào từng vấn đề cụ thể để biến thành thói quen, và là kĩ năng quan trọng trong làm việc.
 
