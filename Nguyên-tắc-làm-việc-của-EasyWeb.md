@@ -6,7 +6,8 @@
 1. **Trách nhiệm tạo Công Việc cho mình**
   - từ yêu cầu do thành viên khác đưa ra
   - tự đề ra để cải thiện công việc.
- 
+  - Không chỉ áp dụng cho cá nhân, mà cho nhóm hoặc tổ chức lớn hơn
+
 2. **Công Việc phải có mô tả, có trạng thái , và có liên kết với Công việc khác**
   - Dùng Issues để thể hiện Công Việc
   - Trạng thái được mô tả bởi `Label`
