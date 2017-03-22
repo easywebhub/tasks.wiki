@@ -17,12 +17,12 @@
  - Đính kèm link `Code Commit` là cách hữu ích để biết rõ vấn đề đang trao đổi
  - kèm các các `Issue` liên quan để liên kết thông tin
  
-4. **Yêu cầu được chia từ trên xuống**
+4. **Yêu cầu Công Việc được chia từ trên xuống**
  - được phân tích, chia nhỏ và giao cho từng cá nhân.
  - Issue chi tiết phải thực hiện bởi 1 cá nhân
  - Issue chi tiết không kéo dài quá 8h
   
-5. **Trạng thái được cập nhật từ dưới lên**
+5. **Trạng thái Công Việc được cập nhật từ dưới lên**
  - Trạng thái công Việc sẽ tổng hợp từ Công Việc chi tiết và đánh giá, cập nhật, thông báo lên trên
  - format báo cáo:   Trạng Thai - Tiêu đề công việc - Link chi tiết - Ghi chú
 
