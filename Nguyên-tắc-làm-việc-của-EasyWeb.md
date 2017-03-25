@@ -14,10 +14,11 @@
     - Trạng thái được mô tả bởi `Label`
     - Liên kết nằm trên cùng của phần mô tả và link tới `Issue` công việc tương ứng
  
-3. **Trao đổi phải dựa trên Công Việc, hạn chế trao đổi trực tiếp và cần lưu trữ lâu dài**
+3. **Trao đổi phải dựa trên Công Việc, hạn chế trao đổi trực tiếp (không hiệu quả) và cần lưu trữ lâu dài**
     - `Comment` trong `Issue` là cách trao đổi gián tiếp và lưu trữ hiệu quả
     - Đính kèm link `Code Commit` là cách hữu ích để biết rõ vấn đề đang trao đổi
     - kèm các các `Issue` liên quan để liên kết thông tin
+    - giải thích [hạn chế trao đổi trực tiếp không hiệu quả](https://github.com/easywebhub/tasks/blob/master/TraoDoiTrucTiepHieuQua.md)
  
 4. **Yêu cầu Công Việc được chia từ trên xuống theo thứ tự**
     1. Yêu Cầu lớn được chia thành nhiều Yêu Cầu nhỏ hơn và giao cho từng cá nhân phụ trách.
