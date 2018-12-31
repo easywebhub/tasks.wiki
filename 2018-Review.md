@@ -1,15 +1,17 @@
 
 ### VinaAS Co., Ltd
-- Revenue: tăng 200% 
-- Members: mở rộng 300%
-- Customers: more 2 long term customers: Song Bình (Fedex VietNam), Nutifood
-- Products
-   - kiemtraOnline.edu.vn: nền tảng đánh giá và hoàn thiện năng lực cho học sinh, sinh viên.
-   - easyPublishing: hệ thống xuất bản nội dung cho nhiều trang báo điện tử
+- Doanh thu: tăng 200% 
+- Nhân sự: số lượng full-time tăng 300%
+- Khách hàng: thêm 2 khách hàng lâu dài, tiêu biểu ở 2 lĩnh vực:
+   - Song Bình, Fedex VietNam: đứng đầu mảng Chuyển phát nhanh ở việt nam
+   - Nutifood: công ty hàng đầu trong lĩnh vực sữa, dinh dưỡng ở việt nam
 
-- Projects: total 13
-   - completed: 12 (> 92%)
-   - not completed: 1 (khách hàng không thanh toán tiếp theo)
+- Sản phẩm
+   - kiemtraOnline.edu.vn: nền tảng đánh giá và hoàn thiện năng lực cho học sinh, sinh viên.
+ 
+- Dự án: tổng cộng 14
+   - hoàn thành: 13 (> 92%) 
+   - chủ động ngưng: 1 (khách hàng không tiếp tục thanh toán)
    
 ### EasyWeb Co., Ltd
 - Solutions: 
