@@ -9,7 +9,7 @@
 - Sản phẩm
    - kiemtraOnline.edu.vn: nền tảng đánh giá và hoàn thiện năng lực cho học sinh, sinh viên.
  
-- Dự án: tổng cộng 14
+- Dự án: tổng cộng 15
    - hoàn thành: 13 (> 92%) 
    - chủ động ngưng: 1 (khách hàng không tiếp tục thanh toán)
    
